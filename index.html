@@ -473,6 +473,23 @@
 
     <!-- Motion design -->
     <link rel="stylesheet" href="motion.css?v=119">
+
+    <style>
+        #cv-choice { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(30,34,50,.45); backdrop-filter: blur(4px); animation: cvc-in .2s ease; }
+        @keyframes cvc-in { from { opacity: 0; } }
+        #cv-choice .cvc-panel { position: relative; width: min(100%, 360px); padding: 28px 24px 24px; border-radius: 22px; background: #fff; color: #3c4256; text-align: center; box-shadow: 0 24px 60px -12px rgba(0,0,0,.35); }
+        #cv-choice h2 { margin: 0 0 4px; font-size: 1.25rem; font-weight: 600; }
+        #cv-choice p { margin: 0 0 18px; font-size: .9rem; opacity: .7; }
+        #cv-choice .cvc-row { display: flex; gap: 12px; }
+        #cv-choice .cvc-row a { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 8px; border-radius: 16px; border: 1px solid #d9e4fc; background: #f3f6ff; color: inherit; font-weight: 500; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+        #cv-choice .cvc-row a:hover, #cv-choice .cvc-row a:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 20px -8px rgba(60,80,160,.4); background: #e8eeff; outline: none; }
+        #cv-choice .cvc-code { font-size: 1.3rem; font-weight: 700; letter-spacing: .08em; }
+        #cv-choice .cvc-x { position: absolute; top: 8px; right: 12px; border: 0; background: none; font-size: 1.6rem; line-height: 1; color: inherit; opacity: .5; cursor: pointer; }
+        #cv-choice .cvc-x:hover { opacity: 1; }
+        html.dark #cv-choice .cvc-panel { background: #23273a; color: #e6e9f5; }
+        html.dark #cv-choice .cvc-row a { background: #2d3248; border-color: #3d4466; }
+        html.dark #cv-choice .cvc-row a:hover, html.dark #cv-choice .cvc-row a:focus-visible { background: #373d5a; }
+    </style>
 </head>
 <body class="antialiased font-light selection:bg-pastel-blue selection:text-pastel-heading">
     <!-- Ouverture du site : le logo remplit la page puis se réduit jusqu'à sa place (voir motion.js / motion.css) -->
@@ -537,7 +554,7 @@
                         </a>
                     </div>
                 </div>
-                <a href="CV_Charles_MARTI.pdf" download="CV_Charles_MARTI.pdf" class="inline-flex items-center gap-2 px-5 py-2 bg-pastel-heading text-white rounded-full text-sm font-medium hover:bg-pastel-text transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5">
+                <a href="CV_Charles_MARTI.pdf" data-cv-choice download="CV_Charles_MARTI.pdf" class="inline-flex items-center gap-2 px-5 py-2 bg-pastel-heading text-white rounded-full text-sm font-medium hover:bg-pastel-text transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5">
                     <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV
                 </a>
                 <div class="flex items-center gap-2 -ml-3">
@@ -573,7 +590,7 @@
                     </a>
                 </div>
                 <div class="pt-2 mt-2 border-t border-gray-200">
-                    <a href="CV_Charles_MARTI.pdf" download="CV_Charles_MARTI.pdf" class="inline-flex items-center gap-2 text-sm font-medium text-pastel-heading hover:text-pastel-text transition-colors">
+                    <a href="CV_Charles_MARTI.pdf" data-cv-choice download="CV_Charles_MARTI.pdf" class="inline-flex items-center gap-2 text-sm font-medium text-pastel-heading hover:text-pastel-text transition-colors">
                         <i class="fa-solid fa-download" aria-hidden="true"></i> Télécharger mon CV
                     </a>
                 </div>
@@ -613,7 +630,7 @@
                 </p>
 
                 <div class="mt-10 reveal delay-300 flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="CV_Charles_MARTI.pdf" download="CV_Charles_MARTI.pdf" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-pastel-heading text-white rounded-full font-medium hover:bg-pastel-text transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:-translate-y-1">
+                    <a href="CV_Charles_MARTI.pdf" data-cv-choice download="CV_Charles_MARTI.pdf" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-pastel-heading text-white rounded-full font-medium hover:bg-pastel-text transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:-translate-y-1">
                         <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Télécharger mon CV
                     </a>
                     <a href="#realisations" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-white border border-pastel-blue text-pastel-heading rounded-full font-medium hover:bg-pastel-blue/20 transition-all duration-300 hover:-translate-y-1">
@@ -949,7 +966,7 @@
                             <button type="button" id="fc-copy" class="inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-white border border-pastel-blue text-pastel-heading rounded-full font-medium hover:bg-pastel-blue/20 transition-all duration-300 hover:-translate-y-0.5">
                                 <i class="fa-regular fa-copy" aria-hidden="true"></i> <span id="fc-copy-label">Copier l'adresse</span>
                             </button>
-                            <a href="CV_Charles_MARTI.pdf" download="CV_Charles_MARTI.pdf" class="sm:col-span-2 inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-white border border-pastel-blue text-pastel-heading rounded-full font-medium hover:bg-pastel-blue/20 transition-all duration-300 hover:-translate-y-0.5">
+                            <a href="CV_Charles_MARTI.pdf" data-cv-choice download="CV_Charles_MARTI.pdf" class="sm:col-span-2 inline-flex items-center justify-center gap-3 px-6 py-3.5 bg-white border border-pastel-blue text-pastel-heading rounded-full font-medium hover:bg-pastel-blue/20 transition-all duration-300 hover:-translate-y-0.5">
                                 <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Télécharger mon CV
                             </a>
                         </div>
@@ -1249,7 +1266,7 @@
                     <a href="#" data-user="charlesmjb" data-domain="gmail.com" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-pastel-heading text-white rounded-full font-medium hover:bg-pastel-text transition-all duration-300 shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:-translate-y-1">
                         <i class="fa-regular fa-envelope" aria-hidden="true"></i> Me contacter
                     </a>
-                    <a href="CV_Charles_MARTI.pdf" download="CV_Charles_MARTI.pdf" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-white border border-pastel-blue text-pastel-heading rounded-full font-medium hover:bg-pastel-blue/20 transition-all duration-300 hover:-translate-y-1">
+                    <a href="CV_Charles_MARTI.pdf" data-cv-choice download="CV_Charles_MARTI.pdf" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-white border border-pastel-blue text-pastel-heading rounded-full font-medium hover:bg-pastel-blue/20 transition-all duration-300 hover:-translate-y-1">
                         <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Télécharger mon CV
                     </a>
                     <a href="#realisations" class="inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-white border border-pastel-blue text-pastel-heading rounded-full font-medium hover:bg-pastel-blue/20 transition-all duration-300 hover:-translate-y-1">
@@ -2325,6 +2342,31 @@
             window.addEventListener('hashchange', view);
             view();
 
+
+            // choix de la langue du CV : petite fenêtre avec deux téléchargements
+            var cvBox = null, cvFrom = null;
+            function closeCvChoice() { if (!cvBox) return; cvBox.remove(); cvBox = null; document.removeEventListener('keydown', cvKey, true); if (cvFrom && cvFrom.focus) cvFrom.focus(); }
+            function cvKey(e) { if (e.key === 'Escape') { e.preventDefault(); closeCvChoice(); } }
+            function openCvChoice(from) {
+                if (cvBox) return;
+                cvFrom = from;
+                var en = window.SITE && window.SITE.lang && window.SITE.lang() === 'en';
+                var L = en ? { t: 'Download my CV', s: 'Choose a language', fr: 'Français', c: 'Close' }
+                           : { t: 'Télécharger mon CV', s: 'Choisis la langue', fr: 'Français', c: 'Fermer' };
+                var items = [['CV_Charles_MARTI.pdf', L.fr, 'FR'], ['CV_Charles_MARTI_EN.pdf', 'English', 'EN']];
+                if (en) items.reverse();
+                cvBox = document.createElement('div');
+                cvBox.id = 'cv-choice'; cvBox.setAttribute('data-i18n-skip', ''); cvBox.setAttribute('role', 'dialog'); cvBox.setAttribute('aria-modal', 'true'); cvBox.setAttribute('aria-labelledby', 'cv-choice-t');
+                cvBox.innerHTML = '<div class="cvc-panel"><button type="button" class="cvc-x" aria-label="' + L.c + '">&times;</button>'
+                    + '<h2 id="cv-choice-t">' + L.t + '</h2><p>' + L.s + '</p><div class="cvc-row">'
+                    + items.map(function (i) { return '<a href="' + i[0] + '" download="' + i[0] + '"><span class="cvc-code">' + i[2] + '</span>' + i[1] + '</a>'; }).join('')
+                    + '</div></div>';
+                document.body.appendChild(cvBox);
+                cvBox.addEventListener('click', function (e) { if (e.target === cvBox || e.target.closest('.cvc-x')) closeCvChoice(); else if (e.target.closest('a')) setTimeout(closeCvChoice, 400); });
+                document.addEventListener('keydown', cvKey, true);
+                cvBox.querySelector('a').focus();
+            }
+
             // clics importants (apparaissent comme « événements » dans le tableau de bord)
             function ev(path, title) { gc({ event: true, path: path, title: title, no_session: true }); }
             document.addEventListener('click', function (e) {
@@ -2336,7 +2378,8 @@
                 if (cv) {
                     if (cv.__gcPass) return;
                     e.preventDefault();
-                    ev('clic-cv', 'Clic : télécharger le CV');
+                    if (cv.hasAttribute('data-cv-choice')) { openCvChoice(cv); return; }   // bouton « CV » : on propose d'abord la langue
+                    ev('clic-cv', 'Clic : télécharger le CV' + (/_EN\.pdf/.test(cv.getAttribute('href')) ? ' (anglais)' : ' (français)'));
                     setTimeout(function () { cv.__gcPass = true; cv.click(); cv.__gcPass = false; }, 250);
                     return;
                 }
