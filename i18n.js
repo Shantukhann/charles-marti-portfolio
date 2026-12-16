@@ -209,6 +209,7 @@
         'Automatisation': 'Automation',
         'Optimisation des tâches répétitives.': 'Optimising repetitive tasks.',
         "Création d'outils et de pages web avec l'IA.": 'Building tools and web pages with AI.',
+        "Développement assisté par l'IA, directement dans le terminal.": 'AI-assisted development, right in the terminal.',
         'Ce que je recherche': "What I'm looking for",
         "Un poste de chef de projet événementiel qui garde du terrain et de l'action : concevoir, produire et coordonner des événements d'envergure, avec de l'autonomie et une équipe à animer.": 'An event project manager role that keeps the field and the action: designing, producing and coordinating large-scale events, with autonomy and a team to lead.',
         'Terrain & action': 'Field & action',
