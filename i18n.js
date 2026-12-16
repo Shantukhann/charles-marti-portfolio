@@ -54,10 +54,10 @@
         /* expériences */
         'Depuis avril 2024': 'Since April 2024',
         'Chef de projet événementiel': 'Event project manager',
-        'Prospection et développement commercial : élargissement du portefeuille clients.': 'Prospecting and business development: expanding the client portfolio.',
+        'Prospection et développement commercial BtoB : élargissement du portefeuille clients.': 'B2B prospecting and business development: growing the client portfolio.',
         'Organisation d’événements : conception et production de séminaires, de galas et soirées de grande envergure, jusqu’à': 'Event organisation: design and production of seminars, galas and large-scale parties, for up to',
         'participants, sur des lieux prestigieux parisiens pour écoles et entreprises issues de divers secteurs.': 'attendees, in prestigious Parisian venues for schools and companies from a range of sectors.',
-        'Gestion en autonomie d’une marque du groupe.': 'Autonomous management of one of the group’s brands.',
+        'Gestion en autonomie de Studios Eden, une marque du groupe.': 'Independent management of Studios Eden, one of the group’s brands.',
         'Développement digital : pilotage de la communication et des réseaux sociaux pour accroître la notoriété de la marque.': 'Digital development: running communication and social media to grow brand awareness.',
         'Gestion de projet 360° : budgétisation, chiffrage, coordination logistique, management et suivi des délais.': '360° project management: budgeting, costing, logistics coordination, team management and deadline tracking.',
         'Relation client : accompagnement de la prise de brief à la réalisation, suivi de la satisfaction et fidélisation.': 'Client relations: support from briefing to delivery, satisfaction follow-up and loyalty.',
@@ -121,7 +121,7 @@
         'Événementiel Privé': 'Private Events',
         "Organisation d'événements pour mes amis (élaboration lumière, système son et DJing).": 'Organising events for friends (lighting design, sound system and DJing).',
         'Sport & Évasion': 'Sport & Adventure',
-        'Capitaine de rugby (champion IDF 2017). Passionné de randonnée en nature et balades en moto.': 'Rugby captain (Île-de-France champion 2017). Passionate about hiking in nature and motorbike rides.',
+        'Ancien capitaine de l\'équipe de rugby Paris 15. Passionné de randonnée en nature et balades en moto.': 'Former captain of the Paris 15 rugby team. Passionate about hiking in nature and motorbike rides.',
         'Relationnel': 'People Skills',
         "Enthousiaste, curieux, sociable et à l'écoute. Grande aisance facilitant le travail en équipe.": 'Enthusiastic, curious, sociable and a good listener. Great ease that makes teamwork natural.',
         /* contact */
